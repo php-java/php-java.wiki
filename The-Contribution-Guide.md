@@ -20,7 +20,7 @@
 ## How to imitate java method.
 - Make Imitated Java method into `\PHPJava\Imitation\` under.
 - Make it same as Java what is name and namespace path.
-- See [https://docs.oracle.com/javase/jp/8/docs/api/index.html](https://docs.oracle.com/javase/jp/8/docs/api/index.html) which is written name and namespace path.
+- See [https://docs.oracle.com/javase/jp/8/docs/api/index.html](https://docs.oracle.com/javase/jp/8/docs/api/index.html) which is wrote name and namespace path.
 - You must write test.
 - Implementation example is here:
   - https://github.com/memory-agape/php-java/pull/35

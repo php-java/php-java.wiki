@@ -26,7 +26,7 @@
   - https://github.com/memory-agape/php-java/pull/35
 
 ## How to fix already bugs.
-TBD
+TBD (I'm translating now.)
 
 ## About contribution languages.
-TBD
+TBD (I'm translating now.)

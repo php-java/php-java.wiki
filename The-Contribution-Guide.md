@@ -1,4 +1,6 @@
 # コントリビューションガイド (日本語)
+The contribution guide written in English has in ending part.
+
 ## Java のメソッドを模倣するのにあたって
 - [https://docs.oracle.com/javase/jp/8/docs/api/index.html](https://docs.oracle.com/javase/jp/8/docs/api/index.html) を参考に同名のメソッドを `\PHPJava\Imitation\` 配下に作っていきます。
 - テストは書くようにお願いいたします。
@@ -33,5 +35,5 @@
 
 ## About contribution languages.
 - You can make an Issue or PR in Japanese or English when you contribute.
-  - Please write in simple English because of We're not a native if you contribute in English.
+  - If you'll contribute in English then please write in simple English because of We're not a native.
 - But You must write in English when you write commentout into  the source code.

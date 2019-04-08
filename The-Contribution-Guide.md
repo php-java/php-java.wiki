@@ -18,15 +18,20 @@
 # The Contribution Guide (English)
 
 ## How to make imitated Java method.
-- Make Imitated Java method into under the `\PHPJava\Imitation\`.
+- Make imitated Java method into under the `\PHPJava\Imitation\`.
 - Make it same as Java what is name and namespace path.
 - See [https://docs.oracle.com/javase/jp/8/docs/api/index.html](https://docs.oracle.com/javase/jp/8/docs/api/index.html) which is wrote name and namespace path.
-- You must write test.
+- You must write a test.
 - Implementation example is here:
   - https://github.com/memory-agape/php-java/pull/35
 
 ## How to fix already bugs.
-TBD (I'm translating now.)
+- Please make an issue or PR if you found a bug, I will be glad.
+- And You must write a test if you make a PR.
+- For example PR is here:
+  - https://github.com/memory-agape/php-java/pull/34
 
 ## About contribution languages.
-TBD (I'm translating now.)
+- You can make an Issue or PR in Japanese or English when you contribute.
+  - Please write in simple English because of We're not a native if you contribute in English.
+- But You must write in English when you write commentout into  the source code.

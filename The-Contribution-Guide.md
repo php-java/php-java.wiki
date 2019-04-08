@@ -18,7 +18,7 @@
 # The Contribution Guide (English)
 
 ## How to make imitated Java method.
-- Make Imitated Java method into `\PHPJava\Imitation\` under.
+- Make Imitated Java method into under the `\PHPJava\Imitation\`.
 - Make it same as Java what is name and namespace path.
 - See [https://docs.oracle.com/javase/jp/8/docs/api/index.html](https://docs.oracle.com/javase/jp/8/docs/api/index.html) which is wrote name and namespace path.
 - You must write test.

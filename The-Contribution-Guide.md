@@ -1,5 +1,5 @@
 # コントリビューションガイド (日本語)
-The contribution guide written in English has in ending part.
+The contribution guide written in English has in the ending part.
 
 ## Java のメソッドを模倣するのにあたって
 - [https://docs.oracle.com/javase/jp/8/docs/api/index.html](https://docs.oracle.com/javase/jp/8/docs/api/index.html) を参考に同名のメソッドを `\PHPJava\Imitation\` 配下に作っていきます。

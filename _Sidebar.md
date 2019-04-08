@@ -1,5 +1,5 @@
 - The Contribution Guide
-- Changelog
+- CHANGELOG
 - How to run JavaClass
 - How to run JavaArchive
 - How to run Kotlin

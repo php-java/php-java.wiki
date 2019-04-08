@@ -1,1 +1,1 @@
-Welcome to the php-java wiki!
+See [The contribution Guide](https://github.com/memory-agape/php-java/wiki/The-Contribution-Guide).

@@ -6,3 +6,4 @@
 - Provided classes
 - Provided methods
 - Provided options
+- Operation Injector

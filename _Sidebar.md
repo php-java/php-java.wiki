@@ -4,6 +4,5 @@
 - How to run JavaArchive
 - How to run Kotlin
 - Provided classes
-- Provided methods
 - Provided options
 - Operation Injector

@@ -3,6 +3,6 @@
 - How to run JavaClass
 - How to run JavaArchive
 - How to run Kotlin
-- Provided classes
+- [Provided classes](Provided-classes)
 - Provided options
 - Operation Injector

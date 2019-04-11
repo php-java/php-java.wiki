@@ -1,8 +1,8 @@
-- [The Contribution Guide](https://github.com/memory-agape/php-java/wiki/The-Contribution-Guide)
+- [The Contribution Guide](The-Contribution-Guide)
 - CHANGELOG
 - How to run JavaClass
 - How to run JavaArchive
 - How to run Kotlin
 - [Provided classes](Provided-classes)
-- [Provided options](https://github.com/memory-agape/php-java/wiki/Provided-options)
+- [Provided options](Provided-options)
 - Operation Injector

@@ -4,7 +4,20 @@
 `FileReader` class is provided APIs for reading pre-compiled `Java` class file.
 
 ### How to use
-TBD
+For an example as follows:
+
+```php
+$javaClass = new JavaClass(
+    new FileReader('/path/to/File.class')
+);
+
+// or 
+
+$javaClass = new JavaClass(
+    new FileReader('/path/to/File')
+);
+```
+
 
 ### Provided methods
 TBD
@@ -41,7 +54,7 @@ TBD
 
 ## PHPJava\Core\JVM\Parameters\GlobalOptions
 ### Introduction
-`GlobalOptions` is provided APIs for changing behavior settings to execute `PHPJava`.
+`GlobalOptions` class is provided APIs for changing behavior settings to execute `PHPJava`.
 
 ### How to use
 TBD
@@ -52,7 +65,7 @@ TBD
 # Types
 ## PHPJava\Kernel\Types\_Boolean
 ### Introduction
-`_Boolean` is provided APIs for emulating `Java`'s `boolean` on `PHPJava`.
+`_Boolean` class is provided APIs for emulating `Java`'s `boolean` on `PHPJava`.
 
 ### How to use
 TBD
@@ -62,7 +75,7 @@ TBD
 
 ## PHPJava\Kernel\Types\_Byte
 ### Introduction
-`_Byte` is provided APIs for emulating `Java`'s `byte` on `PHPJava`.
+`_Byte` class is provided APIs for emulating `Java`'s `byte` on `PHPJava`.
 
 ### How to use
 TBD
@@ -72,7 +85,7 @@ TBD
 
 ## PHPJava\Kernel\Types\_Char
 ### Introduction
-`_Char` is provided APIs for emulating `Java`'s `char` on `PHPJava`.
+`_Char` class is provided APIs for emulating `Java`'s `char` on `PHPJava`.
 
 ### How to use
 TBD
@@ -82,7 +95,7 @@ TBD
 
 ## PHPJava\Kernel\Types\_Double
 ### Introduction
-`_Double` is provided APIs for emulating `Java`'s `double` on `PHPJava`.
+`_Double` class is provided APIs for emulating `Java`'s `double` on `PHPJava`.
 
 ### How to use
 TBD
@@ -92,7 +105,7 @@ TBD
 
 ## PHPJava\Kernel\Types\_Float
 ### Introduction
-`_Float` is provided APIs for emulating `Java`'s `float` on `PHPJava`.
+`_Float` class is provided APIs for emulating `Java`'s `float` on `PHPJava`.
 
 ### How to use
 TBD
@@ -102,7 +115,7 @@ TBD
 
 ## PHPJava\Kernel\Types\_Int
 ### Introduction
-`_Int` is provided APIs for emulating `Java`'s `int` on `PHPJava`.
+`_Int` class is provided APIs for emulating `Java`'s `int` on `PHPJava`.
 
 ### How to use
 TBD
@@ -112,7 +125,7 @@ TBD
 
 ## PHPJava\Kernel\Types\_Long
 ### Introduction
-`_Long` is provided APIs for emulating `Java`'s `long` on `PHPJava`.
+`_Long` class is provided APIs for emulating `Java`'s `long` on `PHPJava`.
 
 ### How to use
 TBD
@@ -122,7 +135,7 @@ TBD
 
 ## PHPJava\Kernel\Types\_Short
 ### Introduction
-`_Short` is provided APIs for emulating `Java`'s `short` on `PHPJava`.
+`_Short` class is provided APIs for emulating `Java`'s `short` on `PHPJava`.
 
 ### How to use
 TBD
@@ -132,7 +145,7 @@ TBD
 
 ## PHPJava\Kernel\Types\_Array\Generator
 ### Introduction
-`Generator` is provided APIs for generating an array with specified `Java`'s type by `PHPJava`.
+`Generator` class is provided APIs for generating an array with specified `Java`'s type by `PHPJava`.
 
 ### How to use
 TBD
@@ -143,7 +156,7 @@ TBD
 # Utilities
 ## PHPJava\Utilities\TypeResolver
 ### Introduction
-`TypeResolver` is provided APIs for resolving `Java`'s signature, converting types to PHP to Java and vice versa.
+`TypeResolver` class is provided APIs for resolving `Java`'s signature, converting types to PHP to Java and vice versa.
 
 ### How to use
 TBD
@@ -153,7 +166,7 @@ TBD
 
 ## PHPJava\Utilities\Formatter
 ### Introduction
-`Formatter` is provided APIs for formatting method names, parameter names and so on.
+`Formatter` class is provided APIs for formatting method names, parameter names and so on.
 
 ### How to use
 TBD

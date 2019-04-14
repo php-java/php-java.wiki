@@ -97,6 +97,13 @@ For an example as follows:
 $javaClass = new JavaClass(
     new InlineReader('File.class', pack('N', 0xCAFEBABE))
 );
+
+or
+ 
+$javaClass = new JavaClass(
+    new InlineReader('/path/to/TheFile.class', file_get_contents('/path/to/away/TheFile.class'))
+);
+
 ```
 
 
@@ -177,57 +184,161 @@ TBD
 
 ### Provided methods
 
+#### Name
+
 ```php
 public function __construct(ReaderInterface $reader, array $options = [])
 ```
+
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
 
 ```php
 public function getOptions(): array
 ```
 
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
+
 ```php
 public function getClassName(bool $shortName = false): string
 ```
+
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
 
 ```php
 public function getInnerClasses(): array
 ```
 
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
+
 ```php
 public function getFields(): array
 ```
+
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
 
 ```php
 public function getMethods(): array
 ```
 
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
+
 ```php
 public function getInvoker(): JavaClassInvoker
 ```
+
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
 
 ```php
 public function appendDebug($log)
 ```
 
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
+
 ```php
 public function hasParentClass(): bool
 ```
+
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
 
 ```php
 public function setParentClass(JavaClass $class): self
 ```
 
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
+
 ```php
 public function getParentClass(): JavaClass
 ```
+
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
 
 ```php
 public function getSuperClass()
 ```
 
+##### Introduction
+TBD
+
+##### Parameters
+TBD
+
+#### Name
+
 ```php
 public function debug(): void
 ```
+
+##### Introduction
+TBD
+
+##### Parameters
+TBD
 
 ***
 

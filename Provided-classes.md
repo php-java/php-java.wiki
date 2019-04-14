@@ -20,17 +20,157 @@ $javaClass = new JavaClass(
 
 
 ### Provided methods
-TBD
+
+#### Name
+
+```php
+public function __construct(string $file)
+```
+
+##### Introduction
+No introduction.
+
+##### Parameters
+
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| $file | string | Specify file path which you want emulating Java class file. |
+
+#### Name
+
+```php
+public function getBinaryReader(): BinaryReader
+```
+
+##### Introduction
+Return an initiated BinaryReader instance. 
+
+##### Parameters
+No parameters.
+
+#### Name
+
+```php
+public function getJavaPathName(): string
+```
+
+##### Introduction
+Get a real Java class file name.
+
+##### Parameters
+No parameters.
+
+#### Name
+
+```php
+public function getFileName(): string
+```
+
+##### Introduction
+Get a real Java class file path.
+
+##### Parameters
+No parameters.
+
+#### Name
+
+```php
+public function __toString(): string
+```
+
+##### Introduction
+Get a real Java class file path.
+
+##### Parameters
+No parameters.
+
+***
 
 ## PHPJava\Core\Stream\Reader\InlineReader
 ### Introduction
 `InlineReader` class is provided APIs for reading pre-compiled `Java` class in inline.
 
 ### How to use
-TBD
+```php
+$javaClass = new JavaClass(
+    new InlineReader('/path/to/File.class')
+);
+
+// or 
+
+$javaClass = new JavaClass(
+    new InlineReader('/path/to/File')
+);
+```
+
 
 ### Provided methods
-TBD
+
+#### Name
+
+```php
+public function __construct(string $fileName, string $code)
+```
+
+##### Introduction
+No introduction.
+
+##### Parameters
+
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| $fileName | string | Specify virtual file name for Java class name. |
+| $code | string | Specify raw Java class binary. |
+
+#### Name
+
+```php
+public function getBinaryReader(): BinaryReader
+```
+
+##### Introduction
+Return an initiated BinaryReader instance. 
+
+##### Parameters
+No parameters.
+
+#### Name
+
+```php
+public function getJavaPathName(): string
+```
+
+##### Introduction
+Get a real Java class file name.
+
+##### Parameters
+No parameters.
+
+#### Name
+
+```php
+public function getFileName(): string
+```
+
+##### Introduction
+Get a real Java class file path.
+
+##### Parameters
+No parameters.
+
+#### Name
+
+```php
+public function __toString(): string
+```
+
+##### Introduction
+Get a real Java class file path.
+
+##### Parameters
+No parameters.
+
+***
 
 ## PHPJava\Core\JavaClass
 ### Introduction
@@ -41,6 +181,8 @@ TBD
 
 ### Provided methods
 TBD
+
+***
 
 ## PHPJava\Core\JavaArchive
 ### Introduction
@@ -62,6 +204,8 @@ TBD
 ### Provided methods
 TBD
 
+***
+
 # Types
 ## PHPJava\Kernel\Types\_Boolean
 ### Introduction
@@ -73,6 +217,8 @@ TBD
 ### Provided methods
 TBD
 
+***
+
 ## PHPJava\Kernel\Types\_Byte
 ### Introduction
 `_Byte` class is provided APIs for emulating `Java`'s `byte` on `PHPJava`.
@@ -82,6 +228,8 @@ TBD
 
 ### Provided methods
 TBD
+
+***
 
 ## PHPJava\Kernel\Types\_Char
 ### Introduction
@@ -93,6 +241,8 @@ TBD
 ### Provided methods
 TBD
 
+***
+
 ## PHPJava\Kernel\Types\_Double
 ### Introduction
 `_Double` class is provided APIs for emulating `Java`'s `double` on `PHPJava`.
@@ -102,6 +252,8 @@ TBD
 
 ### Provided methods
 TBD
+
+***
 
 ## PHPJava\Kernel\Types\_Float
 ### Introduction
@@ -113,6 +265,8 @@ TBD
 ### Provided methods
 TBD
 
+***
+
 ## PHPJava\Kernel\Types\_Int
 ### Introduction
 `_Int` class is provided APIs for emulating `Java`'s `int` on `PHPJava`.
@@ -122,6 +276,8 @@ TBD
 
 ### Provided methods
 TBD
+
+***
 
 ## PHPJava\Kernel\Types\_Long
 ### Introduction
@@ -133,6 +289,8 @@ TBD
 ### Provided methods
 TBD
 
+***
+
 ## PHPJava\Kernel\Types\_Short
 ### Introduction
 `_Short` class is provided APIs for emulating `Java`'s `short` on `PHPJava`.
@@ -142,6 +300,8 @@ TBD
 
 ### Provided methods
 TBD
+
+***
 
 ## PHPJava\Kernel\Types\_Array\Generator
 ### Introduction
@@ -153,6 +313,8 @@ TBD
 ### Provided methods
 TBD
 
+***
+
 # Utilities
 ## PHPJava\Utilities\TypeResolver
 ### Introduction
@@ -163,6 +325,8 @@ TBD
 
 ### Provided methods
 TBD
+
+***
 
 ## PHPJava\Utilities\Formatter
 ### Introduction

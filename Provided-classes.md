@@ -91,15 +91,11 @@ No parameters.
 `InlineReader` class is provided APIs for reading pre-compiled `Java` class in inline.
 
 ### How to use
+For an example as follows:
+
 ```php
 $javaClass = new JavaClass(
-    new InlineReader('/path/to/File.class')
-);
-
-// or 
-
-$javaClass = new JavaClass(
-    new InlineReader('/path/to/File')
+    new InlineReader('File.class', pack('N', 0xCAFEBABE))
 );
 ```
 
@@ -180,7 +176,58 @@ No parameters.
 TBD
 
 ### Provided methods
-TBD
+
+```php
+public function __construct(ReaderInterface $reader, array $options = [])
+```
+
+```php
+public function getOptions(): array
+```
+
+```php
+public function getClassName(bool $shortName = false): string
+```
+
+```php
+public function getInnerClasses(): array
+```
+
+```php
+public function getFields(): array
+```
+
+```php
+public function getMethods(): array
+```
+
+```php
+public function getInvoker(): JavaClassInvoker
+```
+
+```php
+public function appendDebug($log)
+```
+
+```php
+public function hasParentClass(): bool
+```
+
+```php
+public function setParentClass(JavaClass $class): self
+```
+
+```php
+public function getParentClass(): JavaClass
+```
+
+```php
+public function getSuperClass()
+```
+
+```php
+public function debug(): void
+```
 
 ***
 

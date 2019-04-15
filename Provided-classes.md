@@ -28,7 +28,7 @@ public function __construct(string $file)
 ```
 
 ##### Introduction
-No introduction.
+Initiate a Java Class Reader.
 
 ##### Parameters
 
@@ -116,13 +116,13 @@ public function __construct(string $fileName, string $code)
 ```
 
 ##### Introduction
-No introduction.
+Initiate a Java Class Reader.
 
 ##### Parameters
 
 |Name|Type|Description|
 |:-------------:|:-------------:|:-------------:|
-| $fileName | string | Specify virtual file name for Java class name. |
+| $fileName | string | Specify virtual file name for Java class. |
 | $code | string | Specify raw Java class binary. |
 
 #### Name
@@ -180,7 +180,19 @@ No parameters.
 `JavaClass` class is provided APIs for reading `Java` class which implemented `PHPJava\Core\Stream\Reader\ReaderInterface`.
 
 ### How to use
-TBD
+For an example as follows:
+
+```php
+$javaClass = new JavaClass(
+    new FileReader('/path/to/File.class')
+);
+
+// or 
+
+$javaClass = new JavaClass(
+    new FileReader('/path/to/File')
+);
+```
 
 ### Provided methods
 
@@ -191,10 +203,13 @@ public function __construct(ReaderInterface $reader, array $options = [])
 ```
 
 ##### Introduction
-TBD
+Initiate a Java Class.
 
 ##### Parameters
-TBD
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| $reader | ReaderInterface | Specify reader as such as `FileReader` or `InlineReader` |
+| $options | array | Set JavaClass runtime options. |
 
 #### Name
 
@@ -203,10 +218,10 @@ public function getOptions(): array
 ```
 
 ##### Introduction
-TBD
+Return set runtime options on a JavaClass.
 
 ##### Parameters
-TBD
+No parameters.
 
 #### Name
 
@@ -215,10 +230,12 @@ public function getClassName(bool $shortName = false): string
 ```
 
 ##### Introduction
-TBD
+Return running Java's class name.
 
 ##### Parameters
-TBD
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| $shortName | bool | Specify to return value which fully qualified class name or short name. (NOTE: Fully qualified return value is including `$` if it is a inner class) |
 
 #### Name
 
@@ -227,10 +244,10 @@ public function getInnerClasses(): array
 ```
 
 ##### Introduction
-TBD
+Return included inner classes in JavaClass.
 
 ##### Parameters
-TBD
+No parameter.
 
 #### Name
 
@@ -239,10 +256,10 @@ public function getFields(): array
 ```
 
 ##### Introduction
-TBD
+Return specified fields in JavaClass.
 
 ##### Parameters
-TBD
+No parameter.
 
 #### Name
 
@@ -251,10 +268,10 @@ public function getMethods(): array
 ```
 
 ##### Introduction
-TBD
+Return specified methods in JavaClass.
 
 ##### Parameters
-TBD
+No parameter.
 
 #### Name
 
@@ -263,22 +280,25 @@ public function getInvoker(): JavaClassInvoker
 ```
 
 ##### Introduction
-TBD
+Return an `Invoker` which is caller for JavaClass's method.
 
 ##### Parameters
-TBD
+No parameter.
 
 #### Name
 
 ```php
-public function appendDebug($log)
+public function appendDebug(mixed $log): void
 ```
 
 ##### Introduction
-TBD
+Append one line trace. Maybe, you do not use this method.
 
 ##### Parameters
-TBD
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| $log | mixed | Specify a log |
+
 
 #### Name
 
@@ -287,22 +307,24 @@ public function hasParentClass(): bool
 ```
 
 ##### Introduction
-TBD
+Check the JavaClass's parent class.
 
 ##### Parameters
-TBD
+No parameter.
 
 #### Name
 
 ```php
-public function setParentClass(JavaClass $class): self
+public function setParentClass(JavaClass $class): JavaClass
 ```
 
 ##### Introduction
-TBD
+Set parent class.
 
 ##### Parameters
-TBD
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| $class | JavaClass | Specify JavaClass |
 
 #### Name
 
@@ -311,10 +333,10 @@ public function getParentClass(): JavaClass
 ```
 
 ##### Introduction
-TBD
+Return parent class.
 
 ##### Parameters
-TBD
+No parameter.
 
 #### Name
 
@@ -323,10 +345,10 @@ public function getSuperClass()
 ```
 
 ##### Introduction
-TBD
+No feature.
 
 ##### Parameters
-TBD
+No feature.
 
 #### Name
 
@@ -335,10 +357,10 @@ public function debug(): void
 ```
 
 ##### Introduction
-TBD
+Output debug trace.
 
 ##### Parameters
-TBD
+No parameter.
 
 ***
 

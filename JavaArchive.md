@@ -10,7 +10,7 @@ TBD
 #### Name
 
 ```php
-
+public function __construct(string $jarFile, array $options = [])
 ```
 
 ##### Introduction
@@ -23,7 +23,111 @@ No parameters.
 #### Name
 
 ```php
-public function __toString(): string
+public function __destruct()
+```
+
+##### Introduction
+TBD
+
+##### Parameters
+No parameters.
+
+
+#### Name
+
+```php
+public function execute(...$arguments)
+```
+
+##### Introduction
+TBD
+
+##### Parameters
+No parameters.
+
+
+#### Name
+
+```php
+public function __debugInfo()
+```
+
+##### Introduction
+TBD
+
+##### Parameters
+No parameters.
+
+
+#### Name
+
+```php
+public function getVersion(): ?string
+```
+
+##### Introduction
+TBD
+
+##### Parameters
+No parameters.
+
+
+#### Name
+
+```php
+public function getCreatedBy(): ?string
+```
+
+##### Introduction
+TBD
+
+##### Parameters
+No parameters.
+
+
+#### Name
+
+```php
+public function getEntryPointName(): ?string
+```
+
+##### Introduction
+TBD
+
+##### Parameters
+No parameters.
+
+
+#### Name
+
+```php
+public function getClassPaths(): array
+```
+
+##### Introduction
+TBD
+
+##### Parameters
+No parameters.
+
+
+#### Name
+
+```php
+public function getClasses(): array
+```
+
+##### Introduction
+TBD
+
+##### Parameters
+No parameters.
+
+
+#### Name
+
+```php
+public function getClassByName(string $name): JavaClassInterface
 ```
 
 ##### Introduction

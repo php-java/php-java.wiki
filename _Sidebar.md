@@ -9,6 +9,7 @@
         - [PHPJava\Core\Stream\Reader\InlineReader](InlineReader)
         - [PHPJava\Core\JavaClass](JavaClass)
         - [PHPJava\Core\JavaArchive](JavaArchive)
+        - [PHPJava\Core\GlobalOptions](GlobalOptions)
     - **Types**
         - [PHPJava\Kernel\Types\_Boolean](Boolean)
         - [PHPJava\Kernel\Types\_Byte](Byte)

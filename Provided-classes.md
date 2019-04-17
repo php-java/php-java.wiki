@@ -4,8 +4,7 @@
 - [PHPJava\Core\Stream\Reader\InlineReader](InlineReader)
 - [PHPJava\Core\JavaClass](JavaClass)
 - [PHPJava\Core\JavaArchive](JavaArchive)
-
-
+- [PHPJava\Core\GlobalOptions](GlobalOptions)
 
 ***
 

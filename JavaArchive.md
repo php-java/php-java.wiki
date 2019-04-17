@@ -6,6 +6,25 @@
 
 For an example as follows:
 
+1. Write Java:
+```java
+class HelloWorld 
+{
+    public static void main(String[] args)
+    {
+        System.out.println(args[0]);
+    }
+}
+```
+
+2. Compile classes to an archive.
+
+```
+$ javac -encoding UTF8 -d build src/*
+$ cd build && jar -cvfe ../Test.jar Test *
+``` 
+
+3. Write PHPJava:
 ```php
 <?php
 use PHPJava\Core\JavaArchive;
@@ -13,7 +32,7 @@ use PHPJava\Core\JavaArchive;
 // You must pass parameters to entrypoint within the `execute` method.
 // The `execute` method haven't default parameters.
 (new JavaArchive('Test.jar'))
-    ->execute([]);
+    ->execute(["Hello World!"]);
 
 // or
 (new JavaArchive('Test.jar'))
@@ -24,9 +43,11 @@ use PHPJava\Core\JavaArchive;
     ->getMethods()
     ->call(
         'main',
-        []
+        ["Hello World!"]
     );
 ```
+
+You'll get a result `Hello World!`
 
 ### Provided methods
 

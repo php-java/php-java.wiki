@@ -3,7 +3,28 @@
 `JavaArchive` class is provided APIs for executing `.jar` file.
 
 ### How to use
-TBD
+
+```php
+<?php
+use PHPJava\Core\JavaArchive;
+
+// You must pass parameters to entrypoint within the `execute` method.
+// The `execute` method haven't default parameters.
+(new JavaArchive('Test.jar'))
+    ->execute([]);
+
+// or
+(new JavaArchive('Test.jar'))
+    // Specify Test.class on JavaArchive
+    ->getClassByName('Test')
+    ->getInvoker()
+    ->getStatic()
+    ->getMethods()
+    ->call(
+        'main',
+        []
+    );
+```
 
 ### Provided methods
 

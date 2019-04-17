@@ -4,6 +4,8 @@
 
 ### How to use
 
+For an example as follows:
+
 ```php
 <?php
 use PHPJava\Core\JavaArchive;

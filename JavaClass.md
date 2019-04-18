@@ -5,16 +5,43 @@
 ### How to use
 For an example as follows:
 
+1. Write Java:
+```java
+class HelloWorld 
+{
+    public static void main(String[] args)
+    {
+        System.out.println(args[0]);
+    }
+}
+```
+
+2. Compile Java:
+```
+$ javac -UTF8 /path/to/HelloWorld.java
+```
+
+3. Call the main method as follows:
+
 ```php
-$javaClass = new JavaClass(
-    new FileReader('/path/to/File.class')
-);
+<?php
+use PHPJava\Core\JavaClass;
+use PHPJava\Core\Stream\Reader\FileReader;
 
-// or 
+(new JavaClass(new FileReader('/path/to/HelloWorld.class')))
+    ->getInvoker()
+    ->getStatic()
+    ->getMethods()
+    ->call(
+        'main',
+        ["Hello World!"]
+    );
+```
 
-$javaClass = new JavaClass(
-    new FileReader('/path/to/File')
-);
+4. Get the result
+```
+$ php /path/to/HelloWorld.php
+Hello World!
 ```
 
 ### Provided methods

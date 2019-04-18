@@ -225,7 +225,7 @@ echo $result;
 - You may want to call a methods in PHP that contain long type in Java.
 In its case, you can call a method as follows:
 
-#### ex. ) [Recommended] Wrap with `\PHPJava\Kernel\Types\_Long`.
+#### ex. ) [Recommended] Wrap with `\PHPJava\Kernel\Types\\_Long`.
 ##### In Java 
 ```java
 class Test
@@ -243,7 +243,7 @@ class Test
 <?php
 $javaClass->getInvoker()->getStatic()->getMethods()->call(
     'includingLongTypeParameter',
-    new \PHPJava\Kernel\Types\_Long(1234)
+    new \PHPJava\Kernel\Types\\_Long(1234)
 );
 ```
 
@@ -400,14 +400,14 @@ public static void main(java.lang.String[])
 |Java        |PHPJava         |
 |:-------------:|:-------------:|
 |null |null |
-|boolean |\PHPJava\Kernel\Types\\_Boolean (including `__toString`) |
-|char |\PHPJava\Kernel\Types\\_Char (including `__toString`) |
-|byte |\PHPJava\Kernel\Types\\_Byte (including `__toString`) |
-|short |\PHPJava\Kernel\Types\\_Short (including `__toString`) |
-|int |\PHPJava\Kernel\Types\\_Int (including `__toString`) |
-|long |\PHPJava\Kernel\Types\\_Long (including `__toString`) |
-|float |\PHPJava\Kernel\Types\\_Float (including `__toString`) |
-|double |\PHPJava\Kernel\Types\\_Double (including `__toString`) |
+|boolean |\PHPJava\Kernel\Types\\\_Boolean (including `__toString`) |
+|char |\PHPJava\Kernel\Types\\\_Char (including `__toString`) |
+|byte |\PHPJava\Kernel\Types\\\_Byte (including `__toString`) |
+|short |\PHPJava\Kernel\Types\\\_Short (including `__toString`) |
+|int |\PHPJava\Kernel\Types\\\_Int (including `__toString`) |
+|long |\PHPJava\Kernel\Types\\\_Long (including `__toString`) |
+|float |\PHPJava\Kernel\Types\\\_Float (including `__toString`) |
+|double |\PHPJava\Kernel\Types\\\_Double (including `__toString`) |
 
 - **Problem 3:** PHPJava cannot calculate big number of `double` and `float` because `gmp_pow` cannot calculate negative exponents. So, PHPJavas use built-in function `pow`.
 

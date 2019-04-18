@@ -1,4 +1,4 @@
-## PHPJava\Kernel\Types\_Long
+## PHPJava\Kernel\Types\\_Long
 ### Introduction
 `_Long` class is provided APIs for emulating `Java`'s `long` on `PHPJava`.
 

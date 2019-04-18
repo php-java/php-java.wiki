@@ -10,15 +10,15 @@
 
 # Types
 
-- [PHPJava\Kernel\Types\_Boolean](Boolean)
-- [PHPJava\Kernel\Types\_Byte](Byte)
-- [PHPJava\Kernel\Types\_Char](Char)
-- [PHPJava\Kernel\Types\_Double](Double)
-- [PHPJava\Kernel\Types\_Float](Float)
-- [PHPJava\Kernel\Types\_Int](Int)
-- [PHPJava\Kernel\Types\_Long](Long)
-- [PHPJava\Kernel\Types\_Short](Short)
-- [PHPJava\Kernel\Types\_Array\Generator](ArrayGenerator)
+- [PHPJava\Kernel\Types\\_Boolean](Boolean)
+- [PHPJava\Kernel\Types\\_Byte](Byte)
+- [PHPJava\Kernel\Types\\_Char](Char)
+- [PHPJava\Kernel\Types\\_Double](Double)
+- [PHPJava\Kernel\Types\\_Float](Float)
+- [PHPJava\Kernel\Types\\_Int](Int)
+- [PHPJava\Kernel\Types\\_Long](Long)
+- [PHPJava\Kernel\Types\\_Short](Short)
+- [PHPJava\Kernel\Types\\_Array\Generator](ArrayGenerator)
 
 ***
 

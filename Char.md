@@ -1,4 +1,4 @@
-## PHPJava\Kernel\Types\_Char
+## PHPJava\Kernel\Types\\_Char
 ### Introduction
 `_Char` class is provided APIs for emulating `Java`'s `char` on `PHPJava`.
 **This class not been determined of features.** 
@@ -30,7 +30,7 @@ $ javac -UTF8 /path/to/Test.java
 <?php
 use PHPJava\Core\JavaClass;
 use PHPJava\Core\Stream\Reader\FileReader;
-use PHPJava\Kernel\Types\_Byte;
+use PHPJava\Kernel\Types\\_Byte;
 
 (new JavaClass(new FileReader('/path/to/Test.class')))
     ->getInvoker()

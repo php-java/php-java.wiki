@@ -1,4 +1,4 @@
-## PHPJava\Kernel\Types\_Boolean
+## PHPJava\Kernel\Types\\_Boolean
 ### Introduction
 `_Boolean` class is provided APIs for emulating `Java`'s `boolean` on `PHPJava`.
 
@@ -33,7 +33,7 @@ $ javac -UTF8 /path/to/Test.java
 <?php
 use PHPJava\Core\JavaClass;
 use PHPJava\Core\Stream\Reader\FileReader;
-use PHPJava\Kernel\Types\_Boolean;
+use PHPJava\Kernel\Types\\_Boolean;
 
 (new JavaClass(new FileReader('/path/to/Test.class')))
     ->getInvoker()

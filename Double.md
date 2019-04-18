@@ -1,4 +1,4 @@
-## PHPJava\Kernel\Types\_Double
+## PHPJava\Kernel\Types\\_Double
 ### Introduction
 `_Double` class is provided APIs for emulating `Java`'s `double` on `PHPJava`.
 

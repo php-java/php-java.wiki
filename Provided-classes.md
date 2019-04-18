@@ -17,7 +17,7 @@
 - [PHPJava\Kernel\Types\_Float](Float)
 - [PHPJava\Kernel\Types\_Int](Int)
 - [PHPJava\Kernel\Types\_Long](Long)
-- [PHPJava\Kernel\Types\_Long](Short)
+- [PHPJava\Kernel\Types\_Short](Short)
 - [PHPJava\Kernel\Types\_Array\Generator](ArrayGenerator)
 
 ***

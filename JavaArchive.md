@@ -58,10 +58,13 @@ public function __construct(string $jarFile, array $options = [])
 ```
 
 ##### Introduction
-TBD
+Initiate a Java Archive class.
 
 ##### Parameters
-No parameters.
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| $jarFile | string | Specify file path. |
+| $options | array | Set JavArchive/JavaClass runtime options. |
 
 
 #### Name
@@ -71,7 +74,7 @@ public function __destruct()
 ```
 
 ##### Introduction
-TBD
+Initiated Java Archive destruction.
 
 ##### Parameters
 No parameters.
@@ -84,11 +87,12 @@ public function execute(...$arguments)
 ```
 
 ##### Introduction
-TBD
+Execute entrypoint class from initiated Java Archive.
 
 ##### Parameters
-No parameters.
-
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| ...$arguments | ...mixed | Pass anything parameters to entrypoint class. |
 
 #### Name
 
@@ -97,7 +101,7 @@ public function __debugInfo()
 ```
 
 ##### Introduction
-TBD
+For dump java archive information.
 
 ##### Parameters
 No parameters.
@@ -110,7 +114,7 @@ public function getVersion(): ?string
 ```
 
 ##### Introduction
-TBD
+Get a Java archive version.
 
 ##### Parameters
 No parameters.
@@ -123,7 +127,7 @@ public function getCreatedBy(): ?string
 ```
 
 ##### Introduction
-TBD
+Get a Java archive creator name.
 
 ##### Parameters
 No parameters.
@@ -136,7 +140,7 @@ public function getEntryPointName(): ?string
 ```
 
 ##### Introduction
-TBD
+Get a entrypoint class name.
 
 ##### Parameters
 No parameters.
@@ -149,7 +153,7 @@ public function getClassPaths(): array
 ```
 
 ##### Introduction
-TBD
+Get defined class paths in manifest.
 
 ##### Parameters
 No parameters.
@@ -162,7 +166,7 @@ public function getClasses(): array
 ```
 
 ##### Introduction
-TBD
+Return are included Java classes in Java Archive.
 
 ##### Parameters
 No parameters.
@@ -175,7 +179,10 @@ public function getClassByName(string $name): JavaClassInterface
 ```
 
 ##### Introduction
-TBD
+To get initiated class from JavaArchive.
+This method can be manipulate loaded classes.
 
 ##### Parameters
-No parameters.
+|Name|Type|Description|
+|:-------------:|:-------------:|:-------------:|
+| $name | string | Specify class name. |

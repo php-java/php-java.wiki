@@ -4,7 +4,7 @@
 **This class not been determined of features.** 
 
 ### How to use
-The class can be passing `char` type into Java if you want.
+The class can be pass `char` type into Java if you want.
 For an example as follows:
 
 1. Write Java:

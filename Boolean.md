@@ -3,7 +3,7 @@
 `_Boolean` class is provided APIs for emulating `Java`'s `boolean` on `PHPJava`.
 
 ### How to use
-The class can be passing `boolean` type into Java if you want.
+The class can be pass `boolean` type into Java if you want.
 For an example as follows:
 
 1. Write Java:
